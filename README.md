@@ -7,7 +7,6 @@ An n8n-powered WhatsApp assistant that receives incoming text messages, generate
 ![n8n](https://img.shields.io/badge/Workflow-n8n-orange)
 ![AI](https://img.shields.io/badge/LLM-Google%20Gemini-4285F4)
 ![Channel](https://img.shields.io/badge/Channel-WhatsApp-25D366)
-![License](https://img.shields.io/badge/License-MIT-green)
 
 ## What it does
 
@@ -150,4 +149,4 @@ GitHub: [@belioautomation](https://github.com/belioautomation)
 
 ## License
 
-This project is licensed under the MIT License. See the repository's license information for details.
+A license file is not currently included in this repository. Add a `LICENSE` file after choosing the license terms you want to apply.
