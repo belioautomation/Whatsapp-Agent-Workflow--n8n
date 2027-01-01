@@ -1,5 +1,5 @@
 {
-  "name": "Whatsapp Agent",
+  "name": "WhatsApp AI Agent",
   "nodes": [
     {
       "parameters": {
@@ -29,7 +29,7 @@
         "promptType": "define",
         "text": "={{ $json.messages[0].text.body }}",
         "options": {
-          "systemMessage": "You are a fast WhatsApp assistant.\nReply briefly and clearly.\nMaximum 2-3 sentences.\nAvoid long explanations."
+          "systemMessage": "You are a helpful WhatsApp assistant.\nRespond clearly, accurately, and concisely in 2–3 sentences unless the user asks for more detail.\nIf you are unsure, say so rather than inventing information.\nDo not claim to have performed actions or accessed information unless that capability is explicitly available in this workflow."
         }
       },
       "type": "@n8n/n8n-nodes-langchain.agent",
@@ -45,7 +45,7 @@
       "parameters": {
         "operation": "send",
         "phoneNumberId": "1111492195382952",
-        "recipientPhoneNumber": "+639942701877",
+        "recipientPhoneNumber": "={{ $('WhatsApp Trigger').item.json.messages[0].from }}",
         "textBody": "={{ $json.output.substring (0, 4096) }}",
         "additionalFields": {}
       },
@@ -68,7 +68,7 @@
     {
       "parameters": {
         "sessionIdType": "customKey",
-        "sessionKey": "={{ $json.messages[0].id }}"
+        "sessionKey": "={{ $('WhatsApp Trigger').item.json.messages[0].from }}"
       },
       "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
       "typeVersion": 1.4,
