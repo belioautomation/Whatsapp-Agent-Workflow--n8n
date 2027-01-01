@@ -7,6 +7,7 @@ An n8n-powered WhatsApp assistant that receives incoming text messages, generate
 ![n8n](https://img.shields.io/badge/Workflow-n8n-orange)
 ![AI](https://img.shields.io/badge/LLM-Google%20Gemini-4285F4)
 ![Channel](https://img.shields.io/badge/Channel-WhatsApp-25D366)
+![License](https://img.shields.io/badge/License-MIT-green)
 
 ## What it does
 
@@ -57,6 +58,7 @@ The screenshots below show the workflow and its main components.
 ```text
 .
 ├── README.md
+├── LICENSE
 ├── Whatsapp Agent.json
 └── Screenshots/
     ├── Google Gemini Chat Model.png
@@ -143,10 +145,10 @@ These are possible future enhancements, not features currently included in the e
 
 ## Author
 
-**Belio C. Sinangote**
+**Belio Sinangote**
 
 GitHub: [@belioautomation](https://github.com/belioautomation)
 
 ## License
 
-A license file is not currently included in this repository. Add a `LICENSE` file after choosing the license terms you want to apply.
+This project is licensed under the [MIT License](LICENSE).
